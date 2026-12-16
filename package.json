@@ -1,0 +1,28 @@
+{
+  "name": "up09-express-lab-arhipova2",
+  "version": "1.0.0",
+  "description": "- Поднять собственный бэкенд на Express и понять, как устроен запрос → ответ. - Хранить данные **в памяти процесса** — база данных не нужна. - Описать все запросы в коллекции **Bruno**, проверить их вручную и приложить к работе в папке `collection-<фамилия>` - Хостить работу не надо: всё проверяется локально.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node <server.js>",
+    "dev": "node --watch <server.js>"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/32ISR/up09-express-lab-arhipova2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/32ISR/up09-express-lab-arhipova2/issues"
+  },
+  "homepage": "https://github.com/32ISR/up09-express-lab-arhipova2#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+
+
+}
